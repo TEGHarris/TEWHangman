@@ -3,7 +3,7 @@ import json
 letters = list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
 vowels = set("AEIOU")
 
-with open("Oxford 5000.txt","r") as f:
+with open("Oxford 3000.txt","r") as f:
     data = f.readlines()
     words  = [d.strip().upper() for d in data if len(d.strip()) == 4
         and d.strip().upper()[1] in vowels
